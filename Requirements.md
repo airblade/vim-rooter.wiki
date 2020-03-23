@@ -32,5 +32,5 @@ or run only when invoked
 ## Root found:
 
 - change directory (`:cd`)
-- change local directory (`:lcd)
+- change local directory (`:lcd`)
 - echo new directory or not
