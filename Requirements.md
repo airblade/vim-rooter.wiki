@@ -34,3 +34,10 @@ or run only when invoked
 - change directory (`:cd`)
 - change local directory (`:lcd`)
 - echo new directory or not
+
+## Miscellaneous
+
+If `bar` is a symlinked directory:
+
+- `expand('/foo/bar/', ':p')` resolves the symlink 
+- `expand('/foo/bar', ':p')` does not resolve the symlink 
